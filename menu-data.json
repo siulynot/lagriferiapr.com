@@ -17,12 +17,6 @@
       "gap": false,
       "items": [
         {
-          "nombre": "Pelicano",
-          "desc": "Cervezas Camacho 5.4%ABV · Session IPA · 12oz",
-          "precio": "$7",
-          "compact": false
-        },
-        {
           "nombre": "Happy Fest",
           "desc": "Cervezas Camacho 6%ABV · Festbier · 12oz",
           "precio": "$7",
