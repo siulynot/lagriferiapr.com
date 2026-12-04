@@ -17,12 +17,6 @@
       "gap": false,
       "items": [
         {
-          "nombre": "Happy Fest",
-          "desc": "Cervezas Camacho 6%ABV · Festbier · 12oz",
-          "precio": "$7",
-          "compact": false
-        },
-        {
           "nombre": "Pale Ale",
           "desc": "Cervezas Camacho 5.4%ABV · Pale Ale · 12oz",
           "precio": "$7",
@@ -38,6 +32,12 @@
           "nombre": "Ocean Baraka",
           "desc": "Ocean Lab 5.9%ABV · Coffee Stout · 12oz",
           "precio": "$7",
+          "compact": false
+        },
+        {
+          "nombre": "Unidad 9",
+          "desc": "Reina Mora 6.9%ABV · American IPA · 12oz",
+          "precio": "$8",
           "compact": false
         },
         {
