@@ -29,12 +29,6 @@
           "compact": false
         },
         {
-          "nombre": "Ocean Baraka",
-          "desc": "Ocean Lab 5.9%ABV · Coffee Stout · 12oz",
-          "precio": "$7",
-          "compact": false
-        },
-        {
           "nombre": "Pelicano",
           "desc": "Cervezas Camacho 5.4%ABV · Session IPA · 12oz",
           "precio": "$7",
@@ -44,6 +38,12 @@
           "nombre": "Yesca",
           "desc": "Reina Mora x Camacho 5%ABV · Smoked Pils · 12oz",
           "precio": "$8",
+          "compact": false
+        },
+        {
+          "nombre": "Ocean Baraka",
+          "desc": "Ocean Lab 5.9%ABV · Coffee Stout · 12oz",
+          "precio": "$7",
           "compact": false
         },
         {
