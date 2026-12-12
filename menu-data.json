@@ -35,8 +35,20 @@
           "compact": false
         },
         {
+          "nombre": "Brusca",
+          "desc": "Reina Mora 8.5%ABV · Smoked Beer · 12oz",
+          "precio": "$8",
+          "compact": false
+        },
+        {
           "nombre": "Yesca",
           "desc": "Reina Mora x Camacho 5%ABV · Smoked Pils · 12oz",
+          "precio": "$8",
+          "compact": false
+        },
+        {
+          "nombre": "Charamusca",
+          "desc": "Reina Mora x Camacho 7%ABV · Smoked Beer · 12oz",
           "precio": "$8",
           "compact": false
         },
