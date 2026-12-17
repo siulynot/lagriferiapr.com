@@ -47,6 +47,12 @@
           "compact": false
         },
         {
+          "nombre": "Ocean Baraka",
+          "desc": "Ocean Lab 5.9%ABV · Coffee Stout · 12oz",
+          "precio": "$7",
+          "compact": false
+        },
+        {
           "nombre": "Kombucha",
           "desc": "Fermento Comio 0%ABV · Lavanda Limón · 12oz",
           "precio": "$8",
