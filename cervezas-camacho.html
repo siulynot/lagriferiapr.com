@@ -354,6 +354,26 @@
        las dos columnas pueden ceder. */
     #lamina-kauka .grid     { grid-template-columns: 1fr 19vw 1fr; }
     #lamina-kauka .logo-img { width: 17vw; }
+
+    /* ── LA COLUMNA DEL WORDMARK DE GYRO KLUB ────────────
+       Su logotipo es un wordmark apaisado (1.5 de ancho por 1 de alto) dentro
+       de una caja cuadrada; con la columna de siempre se dibujaría pequeño.
+       Se ensancha como la de Burger 662 y 787 Smoke Rub, y el sello «new» de
+       la carta se lleva el mismo amarillo de la casa. */
+    #lamina-gyroklub .grid     { grid-template-columns: 1fr 19vw 1fr; }
+    #lamina-gyroklub .logo-img { width: 17vw; }
+    #lamina-gyroklub .new-tag {
+      display: inline-block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1vw;
+      letter-spacing: 0.08em;
+      color: var(--bg);
+      background: var(--yellow);
+      padding: 0.15vh 0.5vw;
+      margin-left: 0.6vw;
+      transform: rotate(-6deg);
+      vertical-align: middle;
+    }
   </style>
 </head>
 <body>
@@ -1020,6 +1040,84 @@
   </div>
   </div><!-- /slide comida · Kau Kau -->
 
+  <!-- ══════════ LÁMINA 2g · COMIDA · GYRO KLUB ══════════
+       Se enciende con HAY_COMIDA = 'gyroklub'. Ver la nota de la lámina de
+       Chilea: solo entra en la rotación la que el interruptor escoge.
+
+       Popup de comida griega de Lunera's Coffee Shop. La carta del cartel es
+       una lista sola de cinco renglones: los cuatro gyros viven a la izquierda
+       y la única frita, a la derecha. El sello «new» de Pulled Porky se
+       lleva como etiqueta amarilla al lado del nombre. -->
+  <div class="slide popup-comida" id="lamina-gyroklub" hidden>
+  <div class="grid">
+
+    <!-- LEFT: GYROS -->
+    <div class="col">
+     <div class="col-inner">
+      <div class="sec-title">Gyros</div>
+      <div class="sec-rule"></div>
+
+      <div class="item">
+        <div class="item-info">
+          <div class="item-name">Pulled Porky<span class="new-tag">new</span></div>
+          <div class="item-desc">Gyro de pulled pork con un toque de BBQ, feta, chicharrón, cebolla encurtida y salsa tzatziki</div>
+        </div>
+        <span class="item-price">$13</span>
+      </div>
+
+      <div class="item">
+        <div class="item-info">
+          <div class="item-name">Selene</div>
+          <div class="item-desc">Gyro de cordero, feta, tomate, cebolla encurtida y aioli de cilantro</div>
+        </div>
+        <span class="item-price">$13</span>
+      </div>
+
+      <div class="item">
+        <div class="item-info">
+          <div class="item-name">Venus</div>
+          <div class="item-desc">Gyro de pollo, pesto, feta, tomate, cebolla encurtida y bálsamico</div>
+        </div>
+        <span class="item-price">$12</span>
+      </div>
+
+      <div class="item">
+        <div class="item-info">
+          <div class="item-name">Áurea</div>
+          <div class="item-desc">Gyro de falafel, feta, tomates, cebolla encurtida y salsa tzatziki [veggie option]</div>
+        </div>
+        <span class="item-price">$12</span>
+      </div>
+
+     </div><!-- /col-inner -->
+    </div>
+
+    <!-- CENTER: GYRO KLUB -->
+    <div class="center">
+      <img class="logo-img" src="media/gyroklub-logo.png" alt="Gyro Klub by Lunera's Coffee Shop">
+      <div class="tagline-comida">Greek street food ·<br>island flavor</div>
+      <div class="site">@gyroklub_ · lagriferiapr.com</div>
+    </div>
+
+    <!-- RIGHT: FRIES -->
+    <div class="col">
+     <div class="col-inner">
+      <div class="sec-title">Fries</div>
+      <div class="sec-rule"></div>
+
+      <div class="item">
+        <div class="item-info">
+          <div class="item-name">Ziki Fries</div>
+          <div class="item-desc">Papas fritas, tzatziki, feta y cebolla encurtida</div>
+        </div>
+        <span class="item-price">$8</span>
+      </div>
+     </div><!-- /col-inner -->
+    </div>
+
+  </div>
+  </div><!-- /slide comida · Gyro Klub -->
+
 
   </div><!-- /stage -->
 
@@ -1207,7 +1305,7 @@
       // hay en pantalla» contra «lo que dice el archivo» sea siempre justo.
       function cualPopup(v) {
         var s = String(v == null ? '' : v).toLowerCase().replace(/['"\s]/g, '');
-        return (s === 'chilea' || s === 'chona' || s === 'burger662' || s === '787smoke' || s === 'kauka') ? s : '';
+        return (s === 'chilea' || s === 'chona' || s === 'burger662' || s === '787smoke' || s === 'kauka' || s === 'gyroklub') ? s : '';
       }
 
       var comidaEnPantalla   = cualPopup(window.HAY_COMIDA);
