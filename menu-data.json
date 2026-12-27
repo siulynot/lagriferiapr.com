@@ -23,12 +23,6 @@
           "compact": false
         },
         {
-          "nombre": "Bierwagen",
-          "desc": "Cervezas Camacho 6%ABV · Helles Bock · 12oz",
-          "precio": "$7",
-          "compact": false
-        },
-        {
           "nombre": "Pelicano",
           "desc": "Cervezas Camacho 5.4%ABV · Session IPA · 12oz",
           "precio": "$7",
